@@ -1,6 +1,6 @@
 # Hi
 
-I'm a Ph.D. student at Tsinghua University working on **High-Performance Computing (HPC)** and **AI Infrastructure**. 
+I'm a Ph.D. student at Tsinghua University working on **HPC** and **AI Infra**. 
 
 ## What I'm Working On
 
